@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  color: white;
+  text-decoration: underline;
+  font-size: 2rem;
+}
+
+.icon {
+  width: 150px;
+  height: 200px;
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 0 20px 5px rgba(255,255,255,0.3);
+  transition: all 0.3s ease;
+  animation: rotate 8s linear infinite; 
+}
+
+.sun {
+  background: radial-gradient(circle, #FFD700 60%, #FFA500 100%);
+  box-shadow: 0 0 30px 10px #FFD700;
+}
+
+.moon {
+  background: #eae9e9;
+  box-shadow: 0 0 20px 5px #f8f4f4;
+}
+.moon::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 40px; 
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+.icon:hover {
+  transform: scale(1.1); 
+  box-shadow: 0 0 40px 15px rgba(255,255,255,0.5);
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
